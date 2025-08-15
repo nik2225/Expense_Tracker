@@ -9,7 +9,7 @@ const JWT_SECRET=require("../config");
 const app = express();
 const port = process.env.PORT || 5000;
 
-const dbURI = 'mongodb+srv://digvijaykesare1123:Vijay%401123@cluster0.jthgjzy.mongodb.net/expense';
+const dbURI = 'mongodb+srv://nikbhamare2225:Luffy1722@expensetracker.p2hk1u7.mongodb.net/';
 
 mongoose.connect(dbURI, { useNewUrlParser: true, useUnifiedTopology: true })
   .then(() => console.log('Connected to MongoDB'))
